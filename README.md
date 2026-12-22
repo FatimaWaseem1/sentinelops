@@ -1,5 +1,7 @@
 # SentinelOps
 
+**[Try the live demo](https://fatima-sentinelops.streamlit.app)** It may take a minute to wake up.
+
 An interactive hackathon demo of how a team of AI agents could handle a fire at a London Underground station, from the first emergency call to dispatch.
 
 The main technical idea is to keep arithmetic away from the language model. Distances to emergency units are calculated by code running in an isolated [Daytona](https://www.daytona.io/) sandbox, so the numbers are never guessed by an LLM.
